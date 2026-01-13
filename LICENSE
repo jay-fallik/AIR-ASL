@@ -1,0 +1,91 @@
+AI-Reserved Apache-Style License (AIR-ASL-1.0)
+
+This license is an independently authored, Apache-style license.
+It is not affiliated with or endorsed by the Apache Software Foundation.
+
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+"License" means this document, the AI-Reserved Apache-Style License (AIR-ASL-1.0).
+
+"Licensor" means the copyright owner or entity authorized by the copyright owner
+that is granting the License.
+
+"You" (or "Your") means an individual or legal entity exercising permissions
+granted by this License.
+
+"Work" means the work of authorship, whether in Source or Object form,
+made available under this License.
+
+"Derivative Works" means any work, whether in Source or Object form,
+that is based on (or derived from) the Work.
+
+"AI System" means any system, model, or process that performs or enables
+machine learning, deep learning, neural networks, large language models,
+generative models, embedding, vectorization, representation learning,
+or automated inference over learned parameters.
+
+"AI Use" includes, but is not limited to:
+(a) training or fine-tuning AI Systems,
+(b) creating embeddings or latent representations,
+(c) retrieval-augmented generation (RAG),
+(d) model distillation or synthesis,
+(e) evaluation, benchmarking, or calibration of AI Systems using the Work,
+(f) use of the Work as input to an AI System, directly or indirectly.
+
+
+2. Grant of Copyright License.
+
+Subject to the terms and conditions of this License, the Licensor hereby grants You
+a perpetual, worldwide, non-exclusive, no-charge, royalty-free copyright license
+to reproduce, prepare Derivative Works of, publicly display, publicly perform,
+sublicense, and distribute the Work and such Derivative Works
+solely for Non-AI Uses.
+
+
+3. AI Use Restriction.
+
+Notwithstanding any other provision of this License, You may not use the Work
+or any Derivative Work, in whole or in part, for any AI Use without obtaining
+a separate, explicit, written license from the Licensor.
+
+This restriction applies regardless of whether the Work is modified,
+transformed, aggregated, or used via an intermediary system.
+
+
+4. Reservation of AI Rights.
+
+All rights to use the Work for AI Use are expressly reserved by the Licensor.
+No rights for AI Use are granted under this License by implication, estoppel,
+or otherwise.
+
+
+5. Patent License Limitation.
+
+Any patent license granted under this License does not extend to patent claims
+that would be infringed by AI Use of the Work.
+
+
+6. Termination.
+
+Any unauthorized AI Use constitutes a material breach of this License and
+results in the immediate termination of the rights granted herein.
+
+
+7. Disclaimer of Warranty.
+
+Unless required by applicable law or agreed to in writing, the Work is provided
+on an "AS IS" basis, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+either express or implied.
+
+
+8. Limitation of Liability.
+
+In no event and under no legal theory shall any Contributor be liable to You
+for damages arising out of the use or inability to use the Work,
+except as required by applicable law.
+
+
+END OF TERMS AND CONDITIONS
